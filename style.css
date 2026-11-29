@@ -1,0 +1,793 @@
+/* ================= GENERAL ================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #111;
+    background-color: rgb(218, 40, 40);
+}
+
+
+/* ================= HEADER ================= */
+
+header {
+    background-color: #18011800;
+    padding: 10px 0;
+}
+
+.header-container {
+    width: 80%;
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #2307c4;
+    text-decoration: none;
+    font-family: Georgia, serif;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* ================= COMMON SECTION ================= */
+
+section {
+    padding: 10px 0 15px;
+}
+
+section h2 {
+    margin: 0 0 4px;
+    font-family: Georgia, serif;
+    font-size: 27px;
+}
+
+section p {
+    margin: 5px 0;
+}
+
+.home-section,
+.projects-section,
+.skills-section,
+.about-section,
+.contact-section,
+.multimedia-section,
+.timetable-section {
+    padding-left: 14%;
+    padding-right: 14%;
+}
+
+
+/* ================= HOME ================= */
+
+.home-section {
+    background-color: #428ec4;
+}
+
+.home-section h3 {
+    margin: 3px 0;
+    font-family: Georgia, serif;
+}
+
+.home-section img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.small-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.home-section figcaption {
+    margin-top: 4px;
+}
+
+
+/* ================= PROJECTS ================= */
+
+.projects-section {
+    background-color: #d49e28;
+}
+
+.projects-section ol {
+    margin-top: 5px;
+}
+
+.projects-section li {
+    margin: 4px 0;
+}
+
+
+/* ================= SKILLS ================= */
+
+.skills-section {
+    background-color: #d6346a;
+}
+
+.skills-section ul {
+    margin-top: 5px;
+}
+
+.skills-section li {
+    margin: 2px 0;
+}
+
+
+/* ================= ABOUT ================= */
+
+.about-section {
+    background-color: #41bb2e;
+}
+
+.about-section dl {
+    display: grid;
+    grid-template-columns: 130px 20px auto;
+    margin-top: 10px;
+}
+
+.about-section dt {
+    font-weight: bold;
+}
+
+.about-section dd {
+    margin: 0;
+}
+
+.about-section dt::after {
+    content: "";
+}
+
+.about-section dt:nth-of-type(1)::after {
+    content: "";
+}
+
+
+/* ================= CONTACT ================= */
+
+.contact-section {
+    background-color: #5638e7;
+}
+
+.contact-section form {
+    max-width: 700px;
+    margin-top: 10px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    align-items: center;
+    margin: 5px 0;
+}
+
+.form-row>label:first-child {
+    font-weight: normal;
+}
+
+.form-row span {
+    color: rgb(59, 211, 92);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #57a882;
+    border-radius: 2px;
+    font-size: 14px;
+}
+
+textarea {
+    height: 70px;
+    resize: vertical;
+}
+
+.options {
+    display: flex;
+    gap: 15px;
+}
+
+.options label {
+    font-weight: normal;
+}
+
+.options input {
+    width: auto;
+}
+
+/* Buttons */
+button {
+    background-color: #5bd807;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+button:hover {
+    background-color: #003366;
+}
+
+/* ================= MULTIMEDIA ================= */
+
+.multimedia-section {
+    background-color: #27d382;
+}
+
+.multimedia-section h3 {
+    margin: 8px 0 4px;
+}
+
+video {
+    max-width: 100%;
+    display: block;
+}
+
+audio {
+    width: 400px;
+    max-width: 100%;
+}
+
+.multimedia-section iframe {
+    display: block;
+    margin-top: 5px;
+}
+
+
+/* ================= TIMETABLE ================= */
+
+.timetable-section {
+    background-color: #71139c;
+    overflow-x: auto;
+}
+
+.timetable-section p {
+    margin-bottom: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 13px;
+}
+
+th,
+td {
+    border: 1px solid #777;
+    padding: 6px;
+}
+
+thead th {
+    background-color: #a55cbb;
+}
+
+tbody th {
+    background-color: #f4dfe5;
+}
+
+tbody td {
+    background-color: #41bb2e;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    background-color: #4b9bd3;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 800px) {
+
+    .header-container {
+        width: 92%;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .home-section,
+    .projects-section,
+    .skills-section,
+    .about-section,
+    .contact-section,
+    .multimedia-section,
+    .timetable-section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 3px;
+    }
+
+    button {
+        margin-left: 0;
+    }
+
+    .about-section dl {
+        grid-template-columns: 100px auto;
+    }
+
+    .about-section dd {
+        grid-column: 2;
+    }
+}
+
+
+
+/* ================= EMPLOYEE DETAILS FORM ================= */
+
+main>h3 {
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin: 20px 14% 0;
+    border-radius: 12px 12px 0 0;
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+
+/* Form Container */
+#employee-form {
+    background: linear-gradient(135deg, #e0f7fa, #e8eaf6);
+    margin: 0 14% 25px;
+    padding: 25px;
+    border: 2px solid #243b55;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Individual Fields */
+#employee-form .field {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+#employee-form .field>label,
+#employee-form .field-title {
+    color: #172554;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+/* Hide Colon */
+#employee-form .colon {
+    display: none;
+}
+
+/* Input Fields */
+#employee-form input:not([type="radio"]):not([type="checkbox"]),
+#employee-form select,
+#employee-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 7px;
+    background-color: white;
+    color: #222;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Input Focus */
+#employee-form input:focus,
+#employee-form select:focus,
+#employee-form textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 7px rgba(37, 99, 235, 0.4);
+}
+
+/* Radio Options */
+#employee-form .inline-options {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+#employee-form .inline-options label {
+    color: #334155;
+    font-weight: 500;
+}
+
+#employee-form input[type="radio"] {
+    accent-color: #2563eb;
+}
+
+/* Address Fields */
+#employee-form .address-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Skills */
+#employee-form .skill-options {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#employee-form .skill-options label {
+    color: #334155;
+    font-weight: 500;
+}
+
+#employee-form input[type="checkbox"] {
+    accent-color: #2563eb;
+}
+
+/* Textarea */
+#employee-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* Buttons */
+#employee-form .actions {
+    display: flex;
+    gap: 15px;
+}
+
+#employee-form .actions button {
+    margin: 0;
+    padding: 12px 30px;
+    background: #1d4ed8;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+#employee-form .actions button:hover {
+    background: #172554;
+    transform: translateY(-2px);
+}
+
+/* Reset Button */
+#employee-form .actions button[type="reset"] {
+    background: #dc2626;
+}
+
+#employee-form .actions button[type="reset"]:hover {
+    background: #991b1b;
+}
+
+/* Success Message */
+#employee-form .notice {
+    display: none;
+    background: #dcfce7;
+    color: #166534;
+    padding: 12px;
+    border-radius: 7px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+#employee-form .notice.show {
+    display: block;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+    main>h3 {
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    #employee-form {
+        margin-left: 5%;
+        margin-right: 5%;
+        padding: 18px;
+    }
+}
+
+
+
+/* ==================================================
+   CSS TYPOGRAPHY AND CASCADE
+================================================== */
+
+.extra-typography {
+    background-color: #f1f5f9;
+    padding: 25px 14%;
+}
+
+.extra-typography h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: #1e3a8a;
+}
+
+.extra-typography h3 {
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    color: #2563eb;
+}
+
+.extra-typography .extra-text {
+    font-size: 17px;
+    line-height: 1.8;
+    letter-spacing: 1px;
+    word-spacing: 3px;
+    text-align: justify;
+    color: #333;
+}
+
+.extra-typography .extra-uppercase {
+    text-transform: uppercase;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.extra-typography .extra-shadow {
+    font-size: 22px;
+    text-shadow: 2px 2px 4px gray;
+}
+
+
+/* ==================================================
+   CSS DISPLAY AND POSITIONING
+================================================== */
+
+.extra-display {
+    background-color: #dbeafe;
+    padding: 25px 14%;
+}
+
+.extra-display h2 {
+    color: #1e40af;
+}
+
+.extra-display .display-block {
+    display: block;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.extra-display .display-inline {
+    display: inline;
+    background-color: #facc15;
+    padding: 8px;
+}
+
+.extra-display .display-inline-block {
+    display: inline-block;
+    background-color: #16a34a;
+    color: white;
+    padding: 12px;
+    margin-top: 15px;
+}
+
+.extra-display .position-container {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e0e7ff;
+}
+
+.extra-display .position-relative {
+    position: relative;
+    left: 10px;
+    background-color: #7c3aed;
+    color: white;
+    padding: 12px;
+}
+
+.extra-display .position-sticky {
+    position: sticky;
+    top: 0;
+    background-color: #0f766e;
+    color: white;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+
+/* ==================================================
+   FLEXBOX LAYOUT
+================================================== */
+
+.extra-flex {
+    background-color: #dcfce7;
+    padding: 25px 14%;
+}
+
+.extra-flex h2 {
+    color: #166534;
+}
+
+.extra-flex .flex-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+    background-color: #bbf7d0;
+}
+
+.extra-flex .flex-item {
+    flex: 1 1 120px;
+    background-color: #15803d;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+
+/* ==================================================
+   CSS GRID
+================================================== */
+
+.extra-grid {
+    background-color: #fef3c7;
+    padding: 25px 14%;
+}
+
+.extra-grid h2 {
+    color: #92400e;
+}
+
+.extra-grid .grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 15px;
+}
+
+.extra-grid .grid-item {
+    background-color: #d97706;
+    color: white;
+    padding: 30px 10px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+
+/* ==================================================
+   ADVANCED CSS
+================================================== */
+
+.extra-advanced {
+    background-color: #ede9fe;
+    padding: 25px 14%;
+}
+
+.extra-advanced h2 {
+    color: #5b21b6;
+}
+
+.extra-advanced .advanced-card {
+    background: linear-gradient(135deg, #6366f1, #9333ea);
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.extra-advanced .advanced-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+.extra-advanced .advanced-button {
+    background-color: white;
+    color: #5b21b6;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.extra-advanced .advanced-button:hover {
+    background-color: #ddd6fe;
+}
+
+
+/* ==================================================
+   RESPONSIVE DESIGN
+================================================== */
+
+@media (max-width: 800px) {
+
+    .extra-typography,
+    .extra-display,
+    .extra-flex,
+    .extra-grid,
+    .extra-advanced {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .extra-grid .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .extra-flex .flex-container {
+        flex-direction: column;
+    }
+
+    .extra-flex .flex-item {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .extra-grid .grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    .extra-typography .extra-text {
+        font-size: 15px;
+    }
+}
